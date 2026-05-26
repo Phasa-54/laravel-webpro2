@@ -70,5 +70,5 @@
         </form>
     </div>
 
-</body> <!--  ambacup -->
+</body>
 </html>
