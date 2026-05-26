@@ -15,8 +15,8 @@
             --text-muted: #94a3b8;
             --accent: #3b82f6;
             --accent-hover: #2563eb;
-            --success: #10b981;
-            --danger: #ef4444;
+            --success: #5bf6c2ff;
+            --danger: #f70000ff;
         }
 
         * {
@@ -259,7 +259,7 @@
     <div class="container">
         <header class="header">
             <h1>Katalog Material</h1>
-            <p>Pusat kebutuhan konstruksi dan renovasi dengan kualitas terbaik untuk proyek Anda.</p>
+            <p>Penuhi kebutuhan konstruksi dan renovasi anda kepada kami!</p>
         </header>
 
         <div class="product-grid">
