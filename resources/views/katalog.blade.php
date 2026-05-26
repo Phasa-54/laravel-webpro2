@@ -259,7 +259,7 @@
     <div class="container">
         <header class="header">
             <h1>Katalog Material</h1>
-            <p>Penuhi kebutuhan konstruksi dan renovasi anda kepada kami!</p>
+            <p>Penuhi kebutuhan konstruksi dan renovasi anda kepada kami! Solusi pekerjaan anda!</p>
         </header>
 
         <div class="product-grid">
